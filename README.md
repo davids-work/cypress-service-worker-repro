@@ -10,7 +10,7 @@ Requires Node.js 22 or later and Chrome.
 
 ```sh
 npm install
-npm test
+npm run test
 ```
 
 The test visits a static page served by Cypress and registers `sw.js`. With Cypress 16.4.0, registration fails:
