@@ -1,0 +1,14 @@
+{
+  "name": "cypress-service-worker-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "16.4.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
